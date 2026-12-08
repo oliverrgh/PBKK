@@ -133,4 +133,3 @@ Isi beberapa kolom atau pilih data dari tabel, lalu klik **Reset Form**. Tampilk
 
 - WPF hanya dapat dijalankan di Windows.
 - Jika aplikasi menampilkan kesalahan koneksi, periksa connection string, status SQL Server/LocalDB, dan pastikan database `StudentDB` sudah dibuat.
-
