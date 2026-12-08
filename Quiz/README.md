@@ -437,24 +437,24 @@ Cakupan: rumus stok (`Available = Quota - Reserved - Sold`), rumus kalkulasi har
   ![Detail Pass E-Ticket & QR Code](Documentation/14-eticket-detail.png) 
   ![Hasil Unduh E-Ticket PDF](Documentation/15-eticket-pdf.png) 
 * **Profil Customer, Ubah Password, & Riwayat Aktivitas (`/customer/profile`)**
-  <!-- ![Profil Customer](Documentation/16-customer-profile.png) -->
+  ![Profil Customer](Documentation/16-customer-profile.png) 
 
 ### 9.3 Super Admin Portal
 
 * **Dashboard Super Admin & Grafik Penjualan Chart.js (`/admin/dashboard`)**
-  <!-- ![Dashboard Super Admin](Documentation/17-admin-dashboard.png) -->
+  ![Dashboard Super Admin](Documentation/17-admin-dashboard.png) 
 * **Manajemen Pengguna & RBAC (`/admin/users`, `/admin/users/create`)**
-  <!-- ![Manajemen Pengguna](Documentation/18-admin-users.png) -->
+  ![Manajemen Pengguna](Documentation/18-admin-users.png) 
 * **Manajemen Kategori Acara (`/admin/categories`)**
-  <!-- ![Manajemen Kategori Acara](Documentation/19-admin-categories.png) -->
+  ![Manajemen Kategori Acara](Documentation/19-admin-categories.png) 
 * **Manajemen Acara, Kategori Tiket, & Penugasan Officer (`/admin/events`, `/admin/events/{id}/tickets`)**
-  <!-- ![Manajemen Acara](Documentation/20-admin-events.png) -->
-  <!-- ![Kategori Tiket & Penugasan Officer](Documentation/21-admin-event-tickets.png) -->
+  ![Manajemen Acara](Documentation/20-admin-events.png)
+  ![Kategori Tiket & Penugasan Officer](Documentation/21-admin-event-tickets.png) 
 * **Manajemen Pemesanan, Detail Booking, & Refund (`/admin/bookings`, `/admin/bookings/{code}`)**
-  <!-- ![Manajemen Pemesanan](Documentation/22-admin-bookings.png) -->
-  <!-- ![Detail Pemesanan Admin](Documentation/23-admin-booking-detail.png) -->
+  ![Manajemen Pemesanan](Documentation/22-admin-bookings.png) 
+  ![Detail Pemesanan Admin](Documentation/23-admin-booking-detail.png) 
 * **Data & Verifikasi Pembayaran (`/admin/payments`)**
-  <!-- ![Verifikasi Pembayaran](Documentation/24-admin-payments.png) -->
+  ![Verifikasi Pembayaran](Documentation/24-admin-payments.png) 
 * **Daftar E-Ticket Terbit (`/admin/tickets`)**
   <!-- ![Daftar E-Ticket Terbit](Documentation/25-admin-etickets.png) -->
 * **Laporan Penjualan & Kehadiran — Export PDF & Excel (`/admin/reports`, `.../pdf`, `.../excel`)**
