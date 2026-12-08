@@ -430,12 +430,12 @@ Cakupan: rumus stok (`Available = Quota - Reserved - Sold`), rumus kalkulasi har
 * **Riwayat Pemesanan Customer (`/customer/bookings`)**
   ![Riwayat Pemesanan Customer](Documentation/11-customer-bookings.png)
 * **Detail Booking, Countdown 15 Menit, & Payment Gateway Sandbox (`/customer/bookings/{code}`)**
-  <!-- ![Detail Booking & Pembayaran](Documentation/11-booking-payment.png) -->
-  <!-- ![Simulasi Payment Gateway & Status Lunas](Documentation/12-booking-paid.png) -->
+  ![Detail Booking & Pembayaran](Documentation/11-riwayat-booking.png)
+  ![Simulasi Payment Gateway & Status Lunas](Documentation/12-detail-booking.png)
 * **E-Ticket Saya, Pass Lengkap QR Code, & Unduh PDF (`/customer/tickets`, `/customer/tickets/{code}`, `.../pdf`)**
-  <!-- ![Daftar E-Ticket Saya](Documentation/13-my-tickets.png) -->
-  <!-- ![Detail Pass E-Ticket & QR Code](Documentation/14-eticket-detail.png) -->
-  <!-- ![Hasil Unduh E-Ticket PDF](Documentation/15-eticket-pdf.png) -->
+  ![Daftar E-Ticket Saya](Documentation/13-tiket-saya.png)
+  ![Detail Pass E-Ticket & QR Code](Documentation/14-eticket-detail.png) 
+  ![Hasil Unduh E-Ticket PDF](Documentation/15-eticket-pdf.png) 
 * **Profil Customer, Ubah Password, & Riwayat Aktivitas (`/customer/profile`)**
   <!-- ![Profil Customer](Documentation/16-customer-profile.png) -->
 
