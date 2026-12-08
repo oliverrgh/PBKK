@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#271713"/>
+
+      <rect x="470" y="0" width="330" height="450" fill="#9A3412"/>
+    <path d="M510 370 A145 145 0 0 1 760 225 L760 370 Z" fill="#FDBA74" fill-opacity="0.92"/>
+    <rect x="520" y="85" width="120" height="120" fill="#F59E0B"/>
+    <circle cx="705" cy="145" r="55" fill="#FFF7ED" fill-opacity="0.9"/>
+
+  <!-- Editorial architectural grid hairlines -->
+  <line x1="40" y1="128" x2="430" y2="128" stroke="#FFF7ED" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="40" y1="358" x2="430" y2="358" stroke="#FFF7ED" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Subtle giant background issue number -->
+  <text x="36" y="114" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" letter-spacing="2.2" fill="#FDBA74">NO. 07 — FESTIVAL &amp; PAMERAN</text>
+
+  <!-- Bold Poster Title (middle-left safe zone) -->
+  <text x="40" y="214" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFF7ED" letter-spacing="-0.5">JAVA DIGITAL</text>
+  <text x="40" y="264" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#FDBA74" letter-spacing="-0.5">ART BIENNALE</text>
+
+  <!-- Accent bar -->
+  <rect x="40" y="288" width="56" height="5" fill="#FDBA74"/>
+
+  <!-- Bottom metadata -->
+  <text x="40" y="334" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#FFF7ED" fill-opacity="0.82">YOGYAKARTA  /  JNM MUSEUM</text>
+  <text x="40" y="396" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#FFF7ED" fill-opacity="0.45">TIKETIN BOX OFFICE</text>
+</svg>

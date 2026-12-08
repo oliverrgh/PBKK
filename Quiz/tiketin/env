@@ -1,0 +1,38 @@
+#--------------------------------------------------------------------
+# Example Environment Configuration file for TIKETIN
+# Copy this file to `.env` and adjust the values for your environment.
+#--------------------------------------------------------------------
+
+# CI_ENVIRONMENT = development
+
+# app.baseURL = 'http://localhost:8080/'
+# app.indexPage = ''
+# app.appTimezone = 'Asia/Jakarta'
+
+#--------------------------------------------------------------------
+# DATABASE
+#--------------------------------------------------------------------
+
+# database.default.hostname = localhost
+# database.default.database = db_tiketin
+# database.default.username = root
+# database.default.password =
+# database.default.DBDriver = MySQLi
+# database.default.port = 3306
+
+#--------------------------------------------------------------------
+# TIKETIN BUSINESS CONFIG
+#--------------------------------------------------------------------
+
+# tiketin.adminFee = 5000
+# tiketin.bookingExpiryMinutes = 15
+# tiketin.webhookSecret = 'tiketin-sandbox-hmac-secret-2026'
+# tiketin.gatewayMode = 'sandbox'
+# tiketin.supportEmail = 'support@tiketin.local'
+# tiketin.supportPhone = '+62 31 5994 251'
+
+#--------------------------------------------------------------------
+# LOGGER
+#--------------------------------------------------------------------
+
+# logger.threshold = 4

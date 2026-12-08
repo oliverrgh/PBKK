@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#0A2524"/>
+
+      <rect x="470" y="0" width="330" height="450" fill="#0F766E"/>
+    <polygon points="635,80 745,145 745,275 635,340 525,275 525,145" fill="none" stroke="#5EEAD4" stroke-width="2.5"/>
+    <polygon points="635,125 705,166 705,254 635,295 565,254 565,166" fill="#5EEAD4" fill-opacity="0.25" stroke="#5EEAD4" stroke-width="1.5"/>
+    <polygon points="635,168 672,190 672,232 635,254 598,232 598,190" fill="#F59E0B"/>
+
+  <!-- Editorial architectural grid hairlines -->
+  <line x1="40" y1="128" x2="430" y2="128" stroke="#F0FDFA" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="40" y1="358" x2="430" y2="358" stroke="#F0FDFA" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Subtle giant background issue number -->
+  <text x="36" y="114" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" letter-spacing="2.2" fill="#F59E0B">NO. 09 — KEGIATAN KOMUNITAS</text>
+
+  <!-- Bold Poster Title (middle-left safe zone) -->
+  <text x="40" y="214" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#F0FDFA" letter-spacing="-0.5">SURABAYA</text>
+  <text x="40" y="264" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#F59E0B" letter-spacing="-0.5">DEVFEST MEETUP</text>
+
+  <!-- Accent bar -->
+  <rect x="40" y="288" width="56" height="5" fill="#F59E0B"/>
+
+  <!-- Bottom metadata -->
+  <text x="40" y="334" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#F0FDFA" fill-opacity="0.82">SURABAYA  /  KORIDOR SIOLA</text>
+  <text x="40" y="396" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#F0FDFA" fill-opacity="0.45">TIKETIN BOX OFFICE</text>
+</svg>

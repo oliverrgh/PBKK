@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 480" preserveAspectRatio="xMidYMid slice" fill="none">
+  <defs>
+    <!-- Soft translucent wave fills -->
+    <linearGradient id="waveFill1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="waveFill2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDBA74" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="arcStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FDBA74" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="orbGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.01"/>
+    </linearGradient>
+
+    <!-- Subtle micro-dot pattern (tiket.com style corner texture) -->
+    <pattern id="dotMatrix" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="#FFFFFF" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <!-- Sweeping layered waves (tiket.com inspired soft ribbon flow) -->
+  <path d="M-40 370 C 220 265, 480 445, 790 345 C 1060 258, 1260 150, 1490 215 L 1490 500 L -40 500 Z" fill="url(#waveFill1)"/>
+  <path d="M-40 420 C 260 345, 550 475, 890 390 C 1150 325, 1310 250, 1490 295 L 1490 500 L -40 500 Z" fill="#FFFFFF" fill-opacity="0.035"/>
+  <path d="M620 -30 C 820 120, 1110 40, 1490 170 L 1490 -30 Z" fill="url(#waveFill2)"/>
+
+  <!-- Fine curved contour & dashed journey arcs -->
+  <path d="M-20 330 C 260 210, 560 410, 880 285 C 1140 185, 1300 95, 1470 155" stroke="url(#arcStroke)" stroke-width="1.5"/>
+  <path d="M-20 355 C 290 245, 590 430, 910 315 C 1165 222, 1320 140, 1470 190" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="6 8"/>
+  <path d="M120 -10 C 310 95, 520 65, 760 15 C 1010 -35, 1210 60, 1460 35" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.2" stroke-dasharray="5 9"/>
+
+  <!-- Translucent geometric orbs & concentric rings -->
+  <circle cx="95" cy="70" r="135" fill="url(#orbGlow)"/>
+  <circle cx="95" cy="70" r="170" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1.2"/>
+  <circle cx="1340" cy="85" r="160" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"/>
+  <circle cx="1340" cy="85" r="110" stroke="#FDBA74" stroke-opacity="0.14" stroke-width="1.2" stroke-dasharray="7 7"/>
+  <circle cx="760" cy="435" r="145" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.2"/>
+  <circle cx="760" cy="435" r="95" fill="#FFFFFF" fill-opacity="0.025"/>
+
+  <!-- Subtle dot grid clusters -->
+  <rect x="42" y="290" width="154" height="110" fill="url(#dotMatrix)" opacity="0.65"/>
+  <rect x="1220" y="270" width="176" height="110" fill="url(#dotMatrix)" opacity="0.65"/>
+  <rect x="650" y="28" width="132" height="66" fill="url(#dotMatrix)" opacity="0.45"/>
+
+  <!-- Faint perforated ticket silhouette motifs (brand watermark) -->
+  <g transform="translate(815, 76) rotate(-14)" opacity="0.09" stroke="#FFFFFF" stroke-width="1.6">
+    <path d="M0 14 A14 14 0 0 1 14 0 H116 A14 14 0 0 1 130 14 V24 A9 9 0 0 0 130 42 V52 A14 14 0 0 1 116 66 H14 A14 14 0 0 1 0 52 V42 A9 9 0 0 0 0 24 Z" fill="#FFFFFF" fill-opacity="0.18"/>
+    <line x1="90" y1="6" x2="90" y2="60" stroke-dasharray="4 5"/>
+    <line x1="18" y1="24" x2="68" y2="24" stroke-linecap="round"/>
+    <line x1="18" y1="38" x2="52" y2="38" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(46, 152) rotate(12)" opacity="0.075" stroke="#FFFFFF" stroke-width="1.5">
+    <path d="M0 11 A11 11 0 0 1 11 0 H89 A11 11 0 0 1 100 11 V19 A7 7 0 0 0 100 33 V41 A11 11 0 0 1 89 52 H11 A11 11 0 0 1 0 41 V33 A7 7 0 0 0 0 19 Z" fill="#FFFFFF" fill-opacity="0.15"/>
+    <line x1="68" y1="5" x2="68" y2="47" stroke-dasharray="3 4"/>
+  </g>
+
+  <g transform="translate(1285, 345) rotate(-18)" opacity="0.08" stroke="#FDBA74" stroke-width="1.5">
+    <path d="M0 11 A11 11 0 0 1 11 0 H95 A11 11 0 0 1 106 11 V20 A7 7 0 0 0 106 34 V43 A11 11 0 0 1 95 54 H11 A11 11 0 0 1 0 43 V34 A7 7 0 0 0 0 20 Z" fill="#FFFFFF" fill-opacity="0.12"/>
+    <line x1="72" y1="5" x2="72" y2="49" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Subtle 4-point sparkles & floating accents -->
+  <g fill="#FFFFFF" fill-opacity="0.22">
+    <path d="M612 68 L615 77 L624 80 L615 83 L612 92 L609 83 L600 80 L609 77 Z"/>
+    <path d="M1175 118 L1177.5 125 L1184.5 127.5 L1177.5 130 L1175 137 L1172.5 130 L1165.5 127.5 L1172.5 125 Z"/>
+    <path d="M248 408 L250 414 L256 416 L250 418 L248 424 L246 418 L240 416 L246 414 Z"/>
+    <circle cx="520" cy="48" r="3" fill-opacity="0.24"/>
+    <circle cx="980" cy="44" r="3.5" fill="#FDBA74" fill-opacity="0.32"/>
+    <circle cx="1095" cy="395" r="3" fill-opacity="0.24"/>
+    <circle cx="385" cy="435" r="2.5" fill="#FDBA74" fill-opacity="0.28"/>
+  </g>
+</svg>

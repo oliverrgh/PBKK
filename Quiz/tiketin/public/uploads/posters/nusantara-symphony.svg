@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#1A1025"/>
+
+      <rect x="475" y="0" width="325" height="450" fill="#2E1842"/>
+    <g fill="none" stroke-width="3">
+        <circle cx="640" cy="225" r="170" stroke="#EAB308" stroke-opacity="0.25"/>
+        <circle cx="640" cy="225" r="130" stroke="#EAB308" stroke-opacity="0.45"/>
+        <circle cx="640" cy="225" r="90" stroke="#EAB308" stroke-opacity="0.85"/>
+        <circle cx="640" cy="225" r="46" fill="#EAB308"/>
+    </g>
+    <path d="M475 335 Q 560 250 640 310 T 800 255" fill="none" stroke="#F472B6" stroke-width="3" stroke-opacity="0.85"/>
+
+  <!-- Editorial architectural grid hairlines -->
+  <line x1="40" y1="128" x2="430" y2="128" stroke="#FAF5EC" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="40" y1="358" x2="430" y2="358" stroke="#FAF5EC" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Subtle giant background issue number -->
+  <text x="36" y="114" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" letter-spacing="2.2" fill="#EAB308">NO. 03 — KONSER &amp; PERTUNJUKAN</text>
+
+  <!-- Bold Poster Title (middle-left safe zone) -->
+  <text x="40" y="214" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#FAF5EC" letter-spacing="-0.5">NUSANTARA</text>
+  <text x="40" y="264" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" fill="#EAB308" letter-spacing="-0.5">SYMPHONY LIVE</text>
+
+  <!-- Accent bar -->
+  <rect x="40" y="288" width="56" height="5" fill="#EAB308"/>
+
+  <!-- Bottom metadata -->
+  <text x="40" y="334" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#FAF5EC" fill-opacity="0.82">JAKARTA  /  ISTORA SENAYAN</text>
+  <text x="40" y="396" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" letter-spacing="2.5" fill="#FAF5EC" fill-opacity="0.45">TIKETIN BOX OFFICE</text>
+</svg>
