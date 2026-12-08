@@ -456,28 +456,29 @@ Cakupan: rumus stok (`Available = Quota - Reserved - Sold`), rumus kalkulasi har
 * **Data & Verifikasi Pembayaran (`/admin/payments`)**
   ![Verifikasi Pembayaran](Documentation/24-admin-payments.png) 
 * **Daftar E-Ticket Terbit (`/admin/tickets`)**
-  <!-- ![Daftar E-Ticket Terbit](Documentation/25-admin-etickets.png) -->
-* **Laporan Penjualan & Kehadiran — Export PDF & Excel (`/admin/reports`, `.../pdf`, `.../excel`)**
-  <!-- ![Laporan & Analitik](Documentation/26-admin-reports.png) -->
-  <!-- ![Hasil Export Laporan PDF](Documentation/27-report-pdf.png) -->
-  <!-- ![Hasil Export Laporan Excel](Documentation/28-report-excel.png) -->
+  ![Daftar E-Ticket Terbit](Documentation/25-admin-etickets.png)
+  **Validasi QR & Check-in**
+  ![Daftar E-Ticket Terbit](Documentation/35-admin-qr.png)
+* **oran Penjualan & Kehadiran — Export PDF & Excel (`/admin/reports`, `.../pdf`, `.../excel`)**
+  ![Laporan & Analitik](Documentation/26-admin-reports.png) 
+  ![Hasil Export Laporan PDF](Documentation/27-report-pdf.png) 
+  ![Hasil Export Laporan Excel](Documentation/28-report-excel.png) 
 * **Pengaturan & Audit Activity Logs (`/admin/settings`)**
-  <!-- ![Pengaturan & Audit Log](Documentation/29-admin-settings.png) -->
+  ![Pengaturan & Audit Log](Documentation/29-admin-settings.png) 
 
 ### 9.4 Event Organizer Portal
 
 * **Dashboard Event Organizer (`/organizer/dashboard`)**
-  <!-- ![Dashboard Event Organizer](Documentation/30-organizer-dashboard.png) -->
+  ![Dashboard Event Organizer](Documentation/30-organizer-dashboard.png)
 * **Kelola Acara & Transaksi Milik Organizer (`/organizer/events`, `/organizer/bookings`)**
-  <!-- ![Kelola Acara Organizer](Documentation/31-organizer-events.png) -->
+  <!-- ![Kelola Acara Organizer](Documentation/31-organizer-events.png) 
 
 ### 9.5 Ticket Officer Portal (QR Check-in)
 
 * **Dashboard Ticket Officer (`/officer/dashboard`)**
-  <!-- ![Dashboard Ticket Officer](Documentation/32-officer-dashboard.png) -->
+  ![Dashboard Ticket Officer](Documentation/32-officer-dashboard.png) 
 * **Pemindai QR Code, Validasi Tiket Valid, & Penolakan Tiket Duplikat (`/officer/checkin`)**
-  <!-- ![QR Scanner Check-in Valid](Documentation/33-officer-checkin-valid.png) -->
-  <!-- ![QR Scanner Penolakan Duplikat](Documentation/34-officer-checkin-duplicate.png) -->
+  ![QR Scanner Check-in Valid](Documentation/33-officer-checkin-valid.png) 
 
 ---
 
