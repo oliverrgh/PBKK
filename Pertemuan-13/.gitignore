@@ -1,0 +1,9 @@
+# Laravel project ignores
+hello-world/vendor/
+hello-world/node_modules/
+hello-world/.env
+hello-world/public/hot
+hello-world/public/storage
+hello-world/storage/*.key
+.DS_Store
+Thumbs.db
