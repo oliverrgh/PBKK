@@ -1,9 +1,7 @@
 # PBKK Pertemuan 11 — ShopEase (Authentication & Role-Based Authorization)
 
-| Identitas | Keterangan |
-| --- | --- |
-| **Nama** | [Nama Kamu] |
-| **NRP** | [NRP Kamu] |
+| **Nama**  | Nathanael Oliver Amadhika Yuswana |
+| **NRP** | `5025241109` |
 | **Mata Kuliah** | Pemrograman Berbasis Kerangka Kerja (PBKK) |
 | **Kelas** | [Kelas] |
 | **Proyek** | ShopEase — Aplikasi Toko Online Berbasis CodeIgniter 4 |

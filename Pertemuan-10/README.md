@@ -1,13 +1,11 @@
 # PBKK Pertemuan 10 — ShopEase (Online Store Frontend & DummyCatalog)
 
-| Identitas | Keterangan |
-| --- | --- |
-| **Nama** | [Nama Kamu] |
-| **NRP** | [NRP Kamu] |
+| **Nama**  | Nathanael Oliver Amadhika Yuswana |
+| **NRP** | `5025241109` |
 | **Mata Kuliah** | Pemrograman Berbasis Kerangka Kerja (PBKK) |
 | **Kelas** | [Kelas] |
 | **Proyek** | ShopEase — Aplikasi Toko Online Berbasis CodeIgniter 4 |
-| **Framework** | CodeIgniter 4.7.6 (PHP 8.2+ & Bootstrap 5.3) |
+| **Framework** | CodeIgniter 4.7.6 (PHP 8.2+, MySQL / MySQLi, & Bootstrap 5.3) |
 
 ---
 

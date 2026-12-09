@@ -1,8 +1,11 @@
 # ShopEase — Aplikasi Toko Online Berbasis CodeIgniter 4
 
-| Nama  | NRP |
-| --- | :---: |
-| **Nathanael Oliver Amadhika Yuswana** | `5025241109` |
+| **Nama**  | Nathanael Oliver Amadhika Yuswana |
+| **NRP** | `5025241109` |
+| **Mata Kuliah** | Pemrograman Berbasis Kerangka Kerja (PBKK) |
+| **Kelas** | [Kelas] |
+| **Proyek** | ShopEase — Aplikasi Toko Online Berbasis CodeIgniter 4 |
+| **Framework** | CodeIgniter 4.7.6 (PHP 8.2+, MySQL / MySQLi, & Bootstrap 5.3) |
 
 ---
 
