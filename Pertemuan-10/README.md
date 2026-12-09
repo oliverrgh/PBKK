@@ -1,6 +1,7 @@
 # PBKK Pertemuan 10 — ShopEase (Online Store Frontend & DummyCatalog)
 
 | Identitas | Keterangan |
+| --- | --- |
 | **Nama**  | Nathanael Oliver Amadhika Yuswana |
 | **NRP** | `5025241109` |
 | **Mata Kuliah** | Pemrograman Berbasis Kerangka Kerja (PBKK) |
