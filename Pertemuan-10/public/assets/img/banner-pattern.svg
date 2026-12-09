@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <pattern id="heroDots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="400" fill="url(#heroDots)" opacity="0.6"/>
+
+  <!-- Flowing decorative waves & rings inside banner -->
+  <path d="M-20 330 C160 250, 340 370, 540 275 C670 215, 745 245, 820 205" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+  <path d="M-20 360 C190 280, 370 395, 575 300 C700 242, 760 270, 820 235" stroke="#38bdf8" stroke-opacity="0.20" stroke-width="1.5" stroke-dasharray="5 7" fill="none"/>
+
+  <circle cx="690" cy="70" r="130" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <circle cx="690" cy="70" r="88" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="95" cy="340" r="95" fill="#ffffff" fill-opacity="0.06"/>
+
+  <!-- Subtle sparkles -->
+  <path d="M430 48 L434 58 L444 62 L434 66 L430 76 L426 66 L416 62 L426 58 Z" fill="#ffffff" fill-opacity="0.22"/>
+  <path d="M565 110 L568 117 L575 120 L568 123 L565 130 L562 123 L555 120 L562 117 Z" fill="#ffffff" fill-opacity="0.18"/>
+</svg>

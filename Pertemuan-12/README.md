@@ -1,6 +1,6 @@
 # ShopEase — Aplikasi Toko Online Berbasis CodeIgniter 4
 
-**ShopEase** adalah aplikasi toko online berbasis web yang dibangun menggunakan **CodeIgniter 4**, **PHP 8+**, **MySQL**, dan **Bootstrap 5** sesuai dengan dokumen *Product Requirement Document (PRD) ShopEase v1.0*.
+**ShopEase** adalah aplikasi toko online berbasis web yang dibangun menggunakan **CodeIgniter 4**, **PHP 8+**, **MySQL**, dan **Bootstrap 5** yang melanjutkan fondasi tampilan Week 10 dan sistem autentikasi Week 11. Pada Pertemuan 12, seluruh katalog produk dimigrasikan penuh dari data dummy ke database relasional MySQL (`db_shopease`) serta dilengkapi siklus transaksi e-commerce menyeluruh (end-to-end).
 
 ---
 
