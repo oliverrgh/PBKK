@@ -14,13 +14,18 @@ document.addEventListener('DOMContentLoaded', () => {
         const toast = document.createElement('div');
         toast.className = `fs-toast ${type === 'danger' ? 'is-danger' : 'is-success'}`;
         toast.setAttribute('role', 'status');
-        toast.innerHTML = `
-            <i class="bi ${type === 'danger' ? 'bi-exclamation-circle-fill text-danger' : 'bi-check-circle-fill text-success'}"></i>
-            <span class="flex-grow-1">${message}</span>
-            <button type="button" class="btn-close btn-close-white ms-2" style="font-size:0.65rem;" aria-label="Tutup"></button>
-        `;
-        const closeBtn = toast.querySelector('.btn-close');
-        closeBtn?.addEventListener('click', () => toast.remove());
+        const icon = document.createElement('i');
+        icon.className = `bi ${type === 'danger' ? 'bi-exclamation-circle-fill text-danger' : 'bi-check-circle-fill text-success'}`;
+        const textSpan = document.createElement('span');
+        textSpan.className = 'flex-grow-1';
+        textSpan.textContent = message;
+        const closeBtn = document.createElement('button');
+        closeBtn.type = 'button';
+        closeBtn.className = 'btn-close btn-close-white ms-2';
+        closeBtn.style.fontSize = '0.65rem';
+        closeBtn.setAttribute('aria-label', 'Tutup');
+        closeBtn.addEventListener('click', () => toast.remove());
+        toast.append(icon, textSpan, closeBtn);
         container.appendChild(toast);
         setTimeout(() => toast.remove(), 4200);
     };
@@ -154,6 +159,11 @@ document.addEventListener('DOMContentLoaded', () => {
             catalogResults.classList.add('d-none');
             catalogSkeleton.classList.remove('d-none');
         };
+        const hideSkeleton = () => {
+            catalogResults.classList.remove('d-none');
+            catalogSkeleton.classList.add('d-none');
+        };
+        window.addEventListener('pageshow', hideSkeleton);
         document.querySelectorAll('[data-catalog-loading-trigger]').forEach(el => {
             if (el.tagName === 'FORM') {
                 el.addEventListener('submit', showSkeleton);

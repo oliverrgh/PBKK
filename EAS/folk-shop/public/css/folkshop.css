@@ -76,7 +76,10 @@
     --bs-body-color: #52525B;
     --bs-border-color: #E4E4E7;
     --bs-link-color: #0F172A;
-    --bs-link-hover-color: #1E293B;
+    --bs-link-color-rgb: 15, 23, 42;
+    --bs-link-hover-color: #334155;
+    --bs-link-hover-color-rgb: 51, 65, 85;
+    --bs-code-color: #0F172A;
     --bs-border-radius: 6px;
     --bs-border-radius-sm: 6px;
     --bs-border-radius-lg: 10px;
@@ -175,16 +178,38 @@ input[type="number"],
     cursor: not-allowed;
 }
 
+code {
+    color: var(--brand-primary);
+    background-color: var(--bg-subtle);
+    padding: 0.12rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
 .btn-outline-primary {
     color: var(--brand-primary);
     border-color: var(--border-default);
     background-color: var(--bg-canvas);
+    --bs-btn-active-bg: var(--brand-primary);
+    --bs-btn-active-border-color: var(--brand-primary);
+    --bs-btn-active-color: #FFFFFF;
 }
 .btn-outline-primary:hover,
 .btn-outline-primary:active {
     background-color: var(--bg-subtle) !important;
     border-color: var(--brand-primary) !important;
     color: var(--brand-primary) !important;
+}
+.btn-check:checked + .btn-outline-primary,
+.btn-check:active + .btn-outline-primary,
+.btn-outline-primary.active {
+    background-color: var(--brand-primary) !important;
+    border-color: var(--brand-primary) !important;
+    color: #FFFFFF !important;
+}
+.btn-check:focus + .btn-outline-primary {
+    box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.14);
 }
 
 .btn-warm-sand,
@@ -578,9 +603,39 @@ input[type="number"],
     pointer-events: none;
     z-index: 0;
 }
-.fs-hero-slide > * {
+.fs-hero-slide > *:not(.fs-hero-decor) {
     position: relative;
     z-index: 1;
+}
+.fs-hero-slide .font-display,
+.fs-hero-slide h1,
+.fs-hero-slide h2,
+.fs-hero-slide h3,
+.fs-hero-compact .font-display,
+.fs-hero-compact h1,
+.fs-hero-compact h2,
+.fs-hero-compact h3 {
+    color: #FFFFFF;
+}
+.fs-hero-glass {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #FFFFFF;
+}
+
+/* Category Icon Tile (Admin Categories Table & Reusable Badges) */
+.fs-category-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-default);
+    color: var(--brand-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
 }
 
 /* Horizontal Category Pills */

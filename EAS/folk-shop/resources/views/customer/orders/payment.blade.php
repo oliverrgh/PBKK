@@ -97,7 +97,7 @@
                                 </div>
                                 <div class="col-md-6">
                                     <label class="form-label small fw-semibold">Catatan (Opsional)</label>
-                                    <input type="text" name="notes" class="form-control form-control-sm" placeholder="Contoh: Transfer dari BCA a.n. Alya">
+                                    <input type="text" name="notes" class="form-control form-control-sm" placeholder="Contoh: Transfer dari BCA a.n. Rennard">
                                 </div>
                                 <div class="col-12">
                                     <img id="proofPreview" src="{{ $order->payment->proof_url ?? '' }}" alt="Preview Bukti" class="rounded-3 border mb-2 {{ $order->payment->proof_url ? '' : 'd-none' }}" style="max-height:180px;">

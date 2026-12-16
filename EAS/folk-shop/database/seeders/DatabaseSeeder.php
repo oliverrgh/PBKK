@@ -23,11 +23,11 @@ class DatabaseSeeder extends Seeder
     {
         $password = Hash::make('password123');
 
-        // 1. Users (Admin, 3 Sellers, 2 Customers)
+        // 1. Users (Admin, 3 Sellers, 2 Customers — Tim & Teman FolkShop)
         $admin = User::updateOrCreate(
             ['email' => 'admin@folkshop.id'],
             [
-                'name' => 'Admin FolkShop',
+                'name' => 'Admin Folkshop',
                 'phone' => '081100001001',
                 'role' => User::ROLE_ADMIN,
                 'is_active' => true,
@@ -37,9 +37,9 @@ class DatabaseSeeder extends Seeder
         );
 
         $seller1 = User::updateOrCreate(
-            ['email' => 'seller@folkshop.id'],
+            ['email' => 'willy@folkshop.id'],
             [
-                'name' => 'Budi Santoso',
+                'name' => 'Willy Marcelius',
                 'phone' => '081234560001',
                 'role' => User::ROLE_SELLER,
                 'is_active' => true,
@@ -49,9 +49,9 @@ class DatabaseSeeder extends Seeder
         );
 
         $seller2 = User::updateOrCreate(
-            ['email' => 'techseller@folkshop.id'],
+            ['email' => 'nathan@folkshop.id'],
             [
-                'name' => 'Siti Rahmawati',
+                'name' => 'Nathanael Oliver Amadhika Yuswana',
                 'phone' => '081234560002',
                 'role' => User::ROLE_SELLER,
                 'is_active' => true,
@@ -61,9 +61,9 @@ class DatabaseSeeder extends Seeder
         );
 
         $seller3 = User::updateOrCreate(
-            ['email' => 'fashionseller@folkshop.id'],
+            ['email' => 'mario@folkshop.id'],
             [
-                'name' => 'Dimas Pratama',
+                'name' => 'Mario Napitupulu',
                 'phone' => '081234560003',
                 'role' => User::ROLE_SELLER,
                 'is_active' => true,
@@ -73,9 +73,9 @@ class DatabaseSeeder extends Seeder
         );
 
         $customer1 = User::updateOrCreate(
-            ['email' => 'customer@folkshop.id'],
+            ['email' => 'rennard@folkshop.id'],
             [
-                'name' => 'Alya Putri',
+                'name' => 'Rennard Filbert Tanjaya',
                 'phone' => '081355550001',
                 'role' => User::ROLE_CUSTOMER,
                 'is_active' => true,
@@ -85,9 +85,9 @@ class DatabaseSeeder extends Seeder
         );
 
         $customer2 = User::updateOrCreate(
-            ['email' => 'rizky@folkshop.id'],
+            ['email' => 'adriel@folkshop.id'],
             [
-                'name' => 'Rizky Mahendra',
+                'name' => 'Adriel Mahira Dharma',
                 'phone' => '081355550002',
                 'role' => User::ROLE_CUSTOMER,
                 'is_active' => true,
@@ -173,7 +173,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => 699000,
                 'stock' => 28,
                 'weight_grams' => 320,
-                'image' => 'uploads/products/headphone-anc.svg',
+                'image' => 'uploads/products/headphone-anc.jpg',
                 'is_flash_sale' => true,
                 'sold_count' => 142,
             ],
@@ -189,7 +189,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => 780000,
                 'stock' => 14,
                 'weight_grams' => 860,
-                'image' => 'uploads/products/mechanical-keyboard.svg',
+                'image' => 'uploads/products/mechanical-keyboard.jpg',
                 'is_flash_sale' => true,
                 'sold_count' => 98,
             ],
@@ -205,7 +205,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => 279000,
                 'stock' => 45,
                 'weight_grams' => 160,
-                'image' => 'uploads/products/gan-charger.svg',
+                'image' => 'uploads/products/gan-charger.jpg',
                 'is_flash_sale' => false,
                 'sold_count' => 210,
             ],
@@ -221,7 +221,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => 245000,
                 'stock' => 36,
                 'weight_grams' => 280,
-                'image' => 'uploads/products/linen-shirt.svg',
+                'image' => 'uploads/products/linen-shirt.jpg',
                 'is_flash_sale' => true,
                 'sold_count' => 176,
             ],
@@ -237,7 +237,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => null,
                 'stock' => 4, // low stock for alert demo
                 'weight_grams' => 620,
-                'image' => 'uploads/products/chore-jacket.svg',
+                'image' => 'uploads/products/chore-jacket.jpg',
                 'is_flash_sale' => false,
                 'sold_count' => 64,
             ],
@@ -253,7 +253,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => 335000,
                 'stock' => 19,
                 'weight_grams' => 1250,
-                'image' => 'uploads/products/ceramic-lamp.svg',
+                'image' => 'uploads/products/ceramic-lamp.jpg',
                 'is_flash_sale' => true,
                 'sold_count' => 87,
             ],
@@ -269,7 +269,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => null,
                 'stock' => 22,
                 'weight_grams' => 1400,
-                'image' => 'uploads/products/ceramic-tea-set.svg',
+                'image' => 'uploads/products/ceramic-tea-set.jpg',
                 'is_flash_sale' => false,
                 'sold_count' => 53,
             ],
@@ -285,7 +285,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => 115000,
                 'stock' => 60,
                 'weight_grams' => 280,
-                'image' => 'uploads/products/gayo-coffee.svg',
+                'image' => 'uploads/products/gayo-coffee.jpg',
                 'is_flash_sale' => true,
                 'sold_count' => 312,
             ],
@@ -301,7 +301,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => null,
                 'stock' => 42,
                 'weight_grams' => 150,
-                'image' => 'uploads/products/artisan-tea.svg',
+                'image' => 'uploads/products/artisan-tea.jpg',
                 'is_flash_sale' => false,
                 'sold_count' => 124,
             ],
@@ -317,7 +317,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => 145000,
                 'stock' => 54,
                 'weight_grams' => 120,
-                'image' => 'uploads/products/botanical-serum.svg',
+                'image' => 'uploads/products/botanical-serum.jpg',
                 'is_flash_sale' => true,
                 'sold_count' => 238,
             ],
@@ -333,7 +333,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => null,
                 'stock' => 31,
                 'weight_grams' => 340,
-                'image' => 'uploads/products/soy-candle.svg',
+                'image' => 'uploads/products/soy-candle.jpg',
                 'is_flash_sale' => false,
                 'sold_count' => 91,
             ],
@@ -349,7 +349,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => 159000,
                 'stock' => 3, // low stock for alert demo
                 'weight_grams' => 410,
-                'image' => 'uploads/products/leather-journal.svg',
+                'image' => 'uploads/products/leather-journal.jpg',
                 'is_flash_sale' => false,
                 'sold_count' => 115,
             ],
@@ -365,7 +365,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => 199000,
                 'stock' => 48,
                 'weight_grams' => 380,
-                'image' => 'uploads/products/vacuum-tumbler.svg',
+                'image' => 'uploads/products/vacuum-tumbler.jpg',
                 'is_flash_sale' => true,
                 'sold_count' => 264,
             ],
@@ -381,7 +381,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => null,
                 'stock' => 25,
                 'weight_grams' => 950,
-                'image' => 'uploads/products/yoga-mat.svg',
+                'image' => 'uploads/products/yoga-mat.jpg',
                 'is_flash_sale' => false,
                 'sold_count' => 79,
             ],
@@ -397,7 +397,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => 385000,
                 'stock' => 21,
                 'weight_grams' => 740,
-                'image' => 'uploads/products/canvas-backpack.svg',
+                'image' => 'uploads/products/canvas-backpack.jpg',
                 'is_flash_sale' => true,
                 'sold_count' => 189,
             ],
@@ -413,7 +413,7 @@ class DatabaseSeeder extends Seeder
                 'original_price' => null,
                 'stock' => 39,
                 'weight_grams' => 350,
-                'image' => 'uploads/products/woven-tote.svg',
+                'image' => 'uploads/products/woven-tote.jpg',
                 'is_flash_sale' => false,
                 'sold_count' => 147,
             ],
@@ -497,7 +497,7 @@ class DatabaseSeeder extends Seeder
             ShippingAddress::create([
                 'user_id' => $customer1->id,
                 'label' => 'Kos ITS Keputih',
-                'recipient_name' => 'Alya Putri',
+                'recipient_name' => 'Rennard Filbert Tanjaya',
                 'phone' => '081355550001',
                 'address_line' => 'Jl. Teknik Kimia No. 14, Keputih, Sukolilo',
                 'city' => 'Surabaya',
@@ -509,7 +509,7 @@ class DatabaseSeeder extends Seeder
             ShippingAddress::create([
                 'user_id' => $customer1->id,
                 'label' => 'Rumah Orang Tua',
-                'recipient_name' => 'Alya Putri',
+                'recipient_name' => 'Rennard Filbert Tanjaya',
                 'phone' => '081355550001',
                 'address_line' => 'Perumahan Graha Famili Blok C-12, Wiyung',
                 'city' => 'Surabaya',
@@ -523,7 +523,7 @@ class DatabaseSeeder extends Seeder
             ShippingAddress::create([
                 'user_id' => $customer2->id,
                 'label' => 'Kantor',
-                'recipient_name' => 'Rizky Mahendra',
+                'recipient_name' => 'Adriel Mahira Dharma',
                 'phone' => '081355550002',
                 'address_line' => 'Jl. Asia Afrika No. 88, Lantai 4',
                 'city' => 'Bandung',

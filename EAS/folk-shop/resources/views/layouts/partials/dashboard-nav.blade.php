@@ -25,7 +25,7 @@
     <a href="{{ route('admin.payments.index') }}" class="fs-sidebar-link justify-content-between {{ request()->routeIs('admin.payments.*') ? 'active' : '' }}">
         <span class="d-flex align-items-center gap-2"><i class="bi bi-credit-card-2-front-fill"></i><span>Verifikasi Bayar</span></span>
         @if(($pendingVerificationCount ?? 0) > 0)
-            <span class="badge rounded-pill bg-warning text-dark">{{ $pendingVerificationCount }}</span>
+            <span class="badge rounded-pill text-white" style="background-color: var(--accent-highlight);">{{ $pendingVerificationCount }}</span>
         @endif
     </a>
     <a href="{{ route('admin.users.index') }}" class="fs-sidebar-link {{ request()->routeIs('admin.users.*') ? 'active' : '' }}">
@@ -47,7 +47,7 @@
     <a href="{{ route('seller.orders.index') }}" class="fs-sidebar-link justify-content-between {{ request()->routeIs('seller.orders.*') ? 'active' : '' }}">
         <span class="d-flex align-items-center gap-2"><i class="bi bi-bag-check-fill"></i><span>Pesanan Masuk</span></span>
         @if(($sellerPendingOrdersCount ?? 0) > 0)
-            <span class="badge rounded-pill bg-warning text-dark">{{ $sellerPendingOrdersCount }}</span>
+            <span class="badge rounded-pill text-white" style="background-color: var(--accent-highlight);">{{ $sellerPendingOrdersCount }}</span>
         @endif
     </a>
 

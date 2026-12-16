@@ -25,7 +25,7 @@
                 @php $product = $wl->product; @endphp
                 <div class="col">
                     <div class="d-flex flex-column h-100">
-                        <x-product-card :product="$product" />
+                        <x-product-card :product="$product" :show-quick-cart="false" />
                         <div class="d-flex gap-2 mt-2">
                             <form action="{{ route('cart.store') }}" method="POST" class="flex-grow-1">
                                 @csrf

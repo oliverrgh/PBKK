@@ -81,8 +81,8 @@
             </div>
 
             @if($user->isCustomer())
-                <div class="fs-card p-4 border-primary" id="buka-toko" style="background:linear-gradient(135deg,#FDF0EB 0%,#FFFFFF 100%);">
-                    <h5 class="font-display fw-bold text-ink mb-1"><i class="bi bi-shop-window text-primary me-2"></i>Mulai Berjualan di FolkShop</h5>
+                <div class="fs-card p-4" id="buka-toko" style="background:linear-gradient(135deg,#F8FAFC 0%,#FFFFFF 100%);border-color:#CBD5E1;">
+                    <h5 class="fs-h3 text-ink mb-1"><i class="bi bi-shop-window text-primary me-2"></i>Mulai Berjualan di FolkShop</h5>
                     <p class="small text-warm-muted mb-3">Upgrade akun Pembeli Anda menjadi Penjual (Seller) gratis dan mulai kelola produk serta pesanan di Seller Center!</p>
                     <form action="{{ route('account.open-store') }}" method="POST">
                         @csrf

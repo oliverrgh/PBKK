@@ -57,6 +57,23 @@
                                     <p class="small text-warm-muted mt-1 mb-3">{{ $addr->full_address }}</p>
                                 </div>
                                 <div class="d-flex flex-wrap gap-2 pt-2 border-top">
+                                    <button
+                                        type="button"
+                                        class="btn btn-sm btn-outline-primary js-edit-address"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#editAddressModal"
+                                        data-action="{{ route('account.addresses.update', $addr) }}"
+                                        data-label="{{ $addr->label }}"
+                                        data-recipient="{{ $addr->recipient_name }}"
+                                        data-phone="{{ $addr->phone }}"
+                                        data-address="{{ $addr->address_line }}"
+                                        data-city="{{ $addr->city }}"
+                                        data-province="{{ $addr->province }}"
+                                        data-postal="{{ $addr->postal_code }}"
+                                        data-default="{{ $addr->is_default ? '1' : '0' }}"
+                                    >
+                                        <i class="bi bi-pencil"></i> Edit
+                                    </button>
                                     @if(! $addr->is_default)
                                         <form action="{{ route('account.addresses.default', $addr) }}" method="POST">
                                             @csrf
@@ -135,4 +152,82 @@
         </div>
     </div>
 </div>
+
+{{-- Edit Address Modal --}}
+<div class="modal fade" id="editAddressModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content rounded-4 border-0">
+            <form id="editAddressForm" action="#" method="POST">
+                @csrf
+                @method('PUT')
+                <div class="modal-header border-bottom">
+                    <h6 class="modal-title fw-bold">Edit Alamat Pengiriman</h6>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-5">
+                            <label class="form-label small fw-semibold">Label Alamat</label>
+                            <input type="text" name="label" id="editAddrLabel" class="form-control form-control-sm" required>
+                        </div>
+                        <div class="col-md-7">
+                            <label class="form-label small fw-semibold">Nama Penerima</label>
+                            <input type="text" name="recipient_name" id="editAddrRecipient" class="form-control form-control-sm" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small fw-semibold">Nomor Telepon</label>
+                            <input type="text" name="phone" id="editAddrPhone" class="form-control form-control-sm" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small fw-semibold">Alamat Lengkap</label>
+                            <textarea name="address_line" id="editAddrLine" rows="2" class="form-control form-control-sm" required></textarea>
+                        </div>
+                        <div class="col-md-5">
+                            <label class="form-label small fw-semibold">Kota / Kabupaten</label>
+                            <input type="text" name="city" id="editAddrCity" class="form-control form-control-sm" required>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label small fw-semibold">Provinsi</label>
+                            <input type="text" name="province" id="editAddrProvince" class="form-control form-control-sm" required>
+                        </div>
+                        <div class="col-md-3">
+                            <label class="form-label small fw-semibold">Kode Pos</label>
+                            <input type="text" name="postal_code" id="editAddrPostal" class="form-control form-control-sm" required>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" name="is_default" id="editAddrDefault" value="1">
+                                <label class="form-check-label small" for="editAddrDefault">Jadikan sebagai alamat utama</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-top">
+                    <button type="button" class="btn btn-warm-sand btn-sm" data-bs-dismiss="modal">Batal</button>
+                    <button type="submit" class="btn btn-primary btn-sm px-4">Simpan Perubahan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
 @endsection
+
+@push('scripts')
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.js-edit-address').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.getElementById('editAddressForm').action = btn.dataset.action;
+            document.getElementById('editAddrLabel').value = btn.dataset.label || '';
+            document.getElementById('editAddrRecipient').value = btn.dataset.recipient || '';
+            document.getElementById('editAddrPhone').value = btn.dataset.phone || '';
+            document.getElementById('editAddrLine').value = btn.dataset.address || '';
+            document.getElementById('editAddrCity').value = btn.dataset.city || '';
+            document.getElementById('editAddrProvince').value = btn.dataset.province || '';
+            document.getElementById('editAddrPostal').value = btn.dataset.postal || '';
+            document.getElementById('editAddrDefault').checked = btn.dataset.default === '1';
+        });
+    });
+});
+</script>
+@endpush

@@ -122,8 +122,8 @@
             </div>
             <div class="p-3 d-flex flex-column gap-2">
                 @forelse($lowStockProducts as $prod)
-                    <div class="d-flex align-items-center justify-content-between gap-2 p-2 rounded-3 bg-sand small">
-                        <div class="min-w-0">
+                    <div class="d-flex align-items-center justify-content-between gap-2 p-2 rounded-3 bg-sand small overflow-hidden">
+                        <div class="flex-grow-1 overflow-hidden" style="min-width: 0;">
                             <div class="fw-semibold text-ink text-truncate">{{ $prod->name }}</div>
                             <span class="badge badge-soft-danger">Sisa {{ $prod->stock }} unit</span>
                         </div>

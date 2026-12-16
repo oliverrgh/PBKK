@@ -1,4 +1,4 @@
-@props(['product', 'showFlashBar' => false])
+@props(['product', 'showFlashBar' => false, 'showQuickCart' => true])
 
 @php
     $isOutOfStock = $product->stock <= 0;
@@ -55,7 +55,7 @@
             </div>
 
             {{-- 5. Quick Action (Full-width secondary + Keranjang / disabled Stok Habis) --}}
-            @if(!$isOwnProduct)
+            @if($showQuickCart && !$isOwnProduct)
                 <div class="fs-card-quick-action">
                     @if($isOutOfStock)
                         <button type="button" class="btn btn-subtle btn-sm w-100" disabled>

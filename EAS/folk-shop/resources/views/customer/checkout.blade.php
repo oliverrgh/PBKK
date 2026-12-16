@@ -45,15 +45,16 @@
                         <div id="savedAddressSection" class="{{ old('address_mode', 'saved') === 'new' ? 'd-none' : '' }}">
                             <div class="row g-2">
                                 @foreach($addresses as $idx => $addr)
+                                    @php $isAddrChecked = (string) old('shipping_address_id', $addresses->first()->id) === (string) $addr->id; @endphp
                                     <div class="col-md-6">
-                                        <label class="d-block p-3 rounded-3 border h-100 cursor-pointer {{ $addr->is_default ? 'border-primary bg-sand' : 'bg-white' }}" style="cursor:pointer;">
+                                        <label class="d-block p-3 rounded-3 border h-100 js-address-card {{ $isAddrChecked ? 'border-primary bg-sand' : 'bg-white' }}" style="cursor:pointer;">
                                             <div class="d-flex align-items-start gap-2">
                                                 <input
                                                     type="radio"
                                                     name="shipping_address_id"
                                                     value="{{ $addr->id }}"
-                                                    class="form-check-input mt-1"
-                                                    {{ (string) old('shipping_address_id', $addresses->first()->id) === (string) $addr->id ? 'checked' : '' }}
+                                                    class="form-check-input mt-1 js-address-radio"
+                                                    {{ $isAddrChecked ? 'checked' : '' }}
                                                 >
                                                 <div class="small">
                                                     <div class="fw-bold text-ink">
@@ -171,14 +172,15 @@
                             ];
                         @endphp
                         @foreach($paymentMethods as $methodKey => $methodLabel)
+                            @php $isPayChecked = old('payment_method', 'qris') === $methodKey; @endphp
                             <div class="col-md-6">
-                                <label class="d-flex align-items-center gap-3 p-3 rounded-3 border bg-white h-100" style="cursor:pointer;">
+                                <label class="d-flex align-items-center gap-3 p-3 rounded-3 border h-100 js-payment-card {{ $isPayChecked ? 'border-primary bg-sand' : 'bg-white' }}" style="cursor:pointer;">
                                     <input
                                         type="radio"
                                         name="payment_method"
                                         value="{{ $methodKey }}"
-                                        class="form-check-input mt-0"
-                                        {{ old('payment_method', 'qris') === $methodKey ? 'checked' : '' }}
+                                        class="form-check-input mt-0 js-payment-radio"
+                                        {{ $isPayChecked ? 'checked' : '' }}
                                     >
                                     <i class="bi {{ $methodIcons[$methodKey][0] }} fs-4 text-primary"></i>
                                     <div>
@@ -321,6 +323,19 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
+    // Highlight active saved address & payment cards
+    const syncRadioCards = (radioSel, cardSel) => {
+        document.querySelectorAll(radioSel).forEach(r => {
+            const card = r.closest(cardSel);
+            if (!card) return;
+            card.classList.toggle('border-primary', r.checked);
+            card.classList.toggle('bg-sand', r.checked);
+            card.classList.toggle('bg-white', !r.checked);
+        });
+    };
+    document.querySelectorAll('.js-address-radio').forEach(r => r.addEventListener('change', () => syncRadioCards('.js-address-radio', '.js-address-card')));
+    document.querySelectorAll('.js-payment-radio').forEach(r => r.addEventListener('change', () => syncRadioCards('.js-payment-radio', '.js-payment-card')));
+
     document.getElementById('btnApplyVoucher')?.addEventListener('click', applyVoucher);
     document.querySelectorAll('.js-quick-voucher').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -328,6 +343,9 @@ document.addEventListener('DOMContentLoaded', () => {
             applyVoucher();
         });
     });
+    if (voucherInput && voucherInput.value.trim() !== '') {
+        applyVoucher();
+    }
 });
 </script>
 @endpush

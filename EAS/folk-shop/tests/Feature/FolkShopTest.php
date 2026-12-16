@@ -25,7 +25,7 @@ class FolkShopTest extends TestCase
 
     public function test_public_storefront_pages_render_successfully(): void
     {
-        $this->get('/')->assertOk()->assertSee('FolkShop')->assertSee('FLASH DEALS');
+        $this->get('/')->assertOk()->assertSee('FolkShop')->assertSee('Promo Terbatas');
 
         $this->get('/products')->assertOk()->assertSee('Filter Pencarian');
 
@@ -47,25 +47,25 @@ class FolkShopTest extends TestCase
     public function test_user_can_register_as_seller_and_store_is_created(): void
     {
         $response = $this->post('/register', [
-            'name' => 'Citra Lestari',
-            'email' => 'citra.seller@folkshop.id',
+            'name' => 'Willy Marcelius Baru',
+            'email' => 'willy.baru@folkshop.id',
             'phone' => '081299998888',
             'role' => 'seller',
-            'store_name' => 'Studio Keramik Citra',
+            'store_name' => 'Studio Keramik Willy',
             'store_city' => 'Malang',
             'password' => 'password123',
             'password_confirmation' => 'password123',
         ]);
 
         $response->assertRedirect(route('seller.dashboard'));
-        $this->assertDatabaseHas('users', ['email' => 'citra.seller@folkshop.id', 'role' => 'seller']);
-        $this->assertDatabaseHas('stores', ['name' => 'Studio Keramik Citra', 'city' => 'Malang']);
+        $this->assertDatabaseHas('users', ['email' => 'willy.baru@folkshop.id', 'role' => 'seller']);
+        $this->assertDatabaseHas('stores', ['name' => 'Studio Keramik Willy', 'city' => 'Malang']);
     }
 
     public function test_rbac_protects_admin_and_seller_routes(): void
     {
-        $customer = User::where('email', 'customer@folkshop.id')->firstOrFail();
-        $seller = User::where('email', 'seller@folkshop.id')->firstOrFail();
+        $customer = User::where('email', 'rennard@folkshop.id')->firstOrFail();
+        $seller = User::where('email', 'willy@folkshop.id')->firstOrFail();
         $admin = User::where('email', 'admin@folkshop.id')->firstOrFail();
 
         // Guest redirected to login
@@ -88,8 +88,8 @@ class FolkShopTest extends TestCase
 
     public function test_full_multistore_cart_checkout_payment_shipping_completion_and_review_flow(): void
     {
-        $customer = User::where('email', 'customer@folkshop.id')->firstOrFail();
-        $seller1 = User::where('email', 'seller@folkshop.id')->firstOrFail();
+        $customer = User::where('email', 'rennard@folkshop.id')->firstOrFail();
+        $seller1 = User::where('email', 'willy@folkshop.id')->firstOrFail();
 
         $prodStore1 = Product::where('slug', 'kopi-arabika-gayo-honey-process-250g')->firstOrFail();
         $prodStore2 = Product::where('slug', 'charger-gan-65w-3-port-fast-charging')->firstOrFail();
@@ -195,7 +195,7 @@ class FolkShopTest extends TestCase
 
     public function test_cancelling_order_restores_product_stock(): void
     {
-        $customer = User::where('email', 'customer@folkshop.id')->firstOrFail();
+        $customer = User::where('email', 'rennard@folkshop.id')->firstOrFail();
         $order = Order::where('user_id', $customer->id)
             ->where('status', Order::STATUS_PENDING_PAYMENT)
             ->with('items')
@@ -215,7 +215,7 @@ class FolkShopTest extends TestCase
 
     public function test_seller_can_crud_products_and_view_reports(): void
     {
-        $seller = User::where('email', 'seller@folkshop.id')->firstOrFail();
+        $seller = User::where('email', 'willy@folkshop.id')->firstOrFail();
         $category = Category::firstOrFail();
 
         // Create product
@@ -304,5 +304,72 @@ class FolkShopTest extends TestCase
         // Admin Reports & CSV export
         $this->actingAs($admin)->get(route('admin.reports.index'))->assertOk()->assertSee('Laporan Penjualan Platform');
         $this->actingAs($admin)->get(route('admin.reports.export'))->assertOk()->assertHeader('content-type', 'text/csv; charset=UTF-8');
+    }
+
+    public function test_customer_can_manage_addresses_wishlist_and_profile(): void
+    {
+        $customer = User::where('email', 'rennard@folkshop.id')->firstOrFail();
+        $product = Product::firstOrFail();
+
+        // Wishlist toggle on & off
+        $this->actingAs($customer)->post(route('wishlist.toggle', $product))->assertRedirect();
+        $this->actingAs($customer)->get(route('wishlist.index'))->assertOk();
+
+        // Address full CRUD (Create, Update, Set Default, Delete)
+        $this->actingAs($customer)->post(route('account.addresses.store'), [
+            'label' => 'Studio Baru',
+            'recipient_name' => 'Rennard Filbert Tanjaya',
+            'phone' => '081355550001',
+            'address_line' => 'Jl. Raya Darmo No. 100',
+            'city' => 'Surabaya',
+            'province' => 'Jawa Timur',
+            'postal_code' => '60264',
+        ])->assertRedirect(route('account.addresses.index'));
+
+        $address = $customer->shippingAddresses()->where('label', 'Studio Baru')->firstOrFail();
+
+        $this->actingAs($customer)->put(route('account.addresses.update', $address), [
+            'label' => 'Studio Utama',
+            'recipient_name' => 'Rennard Filbert Tanjaya',
+            'phone' => '081355550001',
+            'address_line' => 'Jl. Raya Darmo No. 105',
+            'city' => 'Surabaya',
+            'province' => 'Jawa Timur',
+            'postal_code' => '60264',
+            'is_default' => 1,
+        ])->assertRedirect(route('account.addresses.index'));
+
+        $this->assertEquals('Studio Utama', $address->fresh()->label);
+        $this->assertTrue($address->fresh()->is_default);
+
+        $this->actingAs($customer)->delete(route('account.addresses.destroy', $address))
+            ->assertRedirect(route('account.addresses.index'));
+        $this->assertDatabaseMissing('shipping_addresses', ['id' => $address->id]);
+
+        // Profile update
+        $this->actingAs($customer)->put(route('account.profile.update'), [
+            'name' => 'Rennard Filbert Tanjaya',
+            'phone' => '081355559999',
+        ])->assertRedirect();
+        $this->assertEquals('081355559999', $customer->fresh()->phone);
+    }
+
+    public function test_admin_can_toggle_store_status_and_reject_payment(): void
+    {
+        $admin = User::where('email', 'admin@folkshop.id')->firstOrFail();
+        $store = Store::firstOrFail();
+        $wasVerified = $store->is_verified;
+
+        $this->actingAs($admin)->patch(route('admin.stores.verify', $store))->assertRedirect();
+        $this->assertEquals(! $wasVerified, $store->fresh()->is_verified);
+
+        $this->actingAs($admin)->patch(route('admin.stores.status', $store))->assertRedirect();
+        $this->assertEquals('suspended', $store->fresh()->status);
+
+        $payment = Payment::where('status', Payment::STATUS_WAITING)->firstOrFail();
+        $this->actingAs($admin)->post(route('admin.payments.reject', $payment), [
+            'notes' => 'Nominal transfer tidak sesuai.',
+        ])->assertRedirect();
+        $this->assertEquals(Payment::STATUS_REJECTED, $payment->fresh()->status);
     }
 }

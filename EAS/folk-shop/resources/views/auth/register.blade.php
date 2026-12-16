@@ -12,9 +12,9 @@
             <div class="fs-card p-4 p-md-5">
                 <div class="text-center mb-4">
                     <span class="badge badge-soft-primary px-3 py-2 rounded-pill mb-2">Bergabung di FolkShop</span>
-                    <h3 class="font-display fw-bold text-ink mb-1">Buat Akun Baru</h3>
+                    <h1 class="fs-h1 mb-1">Buat Akun Baru</h1>
                     <p class="text-warm-muted small mb-0">
-                        Sudah punya akun? <a href="{{ route('login') }}" class="fw-semibold text-decoration-none">Masuk di sini</a>
+                        Sudah punya akun? <a href="{{ route('login') }}" class="fw-semibold text-ink text-decoration-underline">Masuk di sini</a>
                     </p>
                 </div>
 
@@ -51,13 +51,13 @@
                     <div class="row g-3">
                         <div class="col-12">
                             <label for="regName" class="form-label fw-semibold small">Nama Lengkap</label>
-                            <input type="text" id="regName" name="name" value="{{ old('name') }}" class="form-control @error('name') is-invalid @enderror" placeholder="Contoh: Nadia Kusuma" required>
+                            <input type="text" id="regName" name="name" value="{{ old('name') }}" class="form-control @error('name') is-invalid @enderror" placeholder="Contoh: Adriel Mahira Dharma" required>
                             @error('name')<div class="invalid-feedback">{{ $message }}</div>@enderror
                         </div>
 
                         <div class="col-md-6">
                             <label for="regEmail" class="form-label fw-semibold small">Alamat Email</label>
-                            <input type="email" id="regEmail" name="email" value="{{ old('email') }}" class="form-control @error('email') is-invalid @enderror" placeholder="nadia@email.com" required>
+                            <input type="email" id="regEmail" name="email" value="{{ old('email') }}" class="form-control @error('email') is-invalid @enderror" placeholder="adriel@email.com" required>
                             @error('email')<div class="invalid-feedback">{{ $message }}</div>@enderror
                         </div>
 

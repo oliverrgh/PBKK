@@ -83,7 +83,7 @@
                 </div>
             </div>
 
-            <div class="d-none lg:d-flex d-lg-flex flex-column gap-2 text-end flex-shrink-0" style="position: relative; z-index: 1;">
+            <div class="d-none d-lg-flex flex-column gap-2 text-end flex-shrink-0" style="position: relative; z-index: 1;">
                 <div class="px-3 py-2 rounded-3" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12);">
                     <div class="fs-caption" style="color: rgba(255,255,255,0.72);">Voucher Aktif Hari Ini</div>
                     <div class="fw-bold text-white tabular-nums mt-1">FOLK10 &middot; HEMAT25K</div>
