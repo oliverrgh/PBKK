@@ -2,6 +2,8 @@
 
 | Informasi | Keterangan |
 | --- | --- |
+| **Nama**  | Nathanael Oliver Amadhika Yuswana |
+| **NRP** | `5025241109` |
 | **Mata Kuliah** | Pemrograman Berbasis Kerangka Kerja (PBKK) |
 | **Materi** | Pengenalan Framework CodeIgniter 4 (MVC, Routing, Filters, Migration & Seeder) |
 | **Framework** | CodeIgniter 4.7.7 (PHP 8.2+ & MySQL) |
