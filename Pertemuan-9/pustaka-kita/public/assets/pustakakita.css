@@ -1,0 +1,316 @@
+:root {
+    --pk-cream: #FDFBF7;
+    --pk-cream-alt: #F5F0E6;
+    --pk-ink: #1B3B36;
+    --pk-ink-light: #2B544E;
+    --pk-terracotta: #C85A32;
+    --pk-terracotta-dark: #A64623;
+    --pk-muted: #6C7570;
+    --pk-border: #E6DFD3;
+    --pk-card-bg: #FFFFFF;
+}
+
+body {
+    background-color: var(--pk-cream);
+    color: var(--pk-ink);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3, h4, .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--pk-ink);
+}
+
+a {
+    color: var(--pk-ink);
+}
+
+a:hover {
+    color: var(--pk-terracotta);
+}
+
+/* Navbar */
+.pk-navbar {
+    background-color: rgba(253, 251, 247, 0.96);
+    border-bottom: 1px solid var(--pk-border);
+    backdrop-filter: blur(8px);
+}
+
+.pk-brand {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.45rem;
+    color: var(--pk-ink) !important;
+    letter-spacing: -0.02em;
+}
+
+.pk-brand span {
+    color: var(--pk-terracotta);
+}
+
+.pk-nav-link {
+    color: var(--pk-ink) !important;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.pk-nav-link:hover,
+.pk-nav-link.active {
+    color: var(--pk-terracotta) !important;
+}
+
+/* Buttons */
+.btn-pk-primary {
+    background-color: var(--pk-terracotta);
+    border-color: var(--pk-terracotta);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-pk-primary:hover {
+    background-color: var(--pk-terracotta-dark);
+    border-color: var(--pk-terracotta-dark);
+    color: #fff;
+}
+
+.btn-pk-ink {
+    background-color: var(--pk-ink);
+    border-color: var(--pk-ink);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-pk-ink:hover {
+    background-color: var(--pk-ink-light);
+    border-color: var(--pk-ink-light);
+    color: #fff;
+}
+
+.btn-pk-outline {
+    background-color: transparent;
+    border: 1.5px solid var(--pk-ink);
+    color: var(--pk-ink);
+    font-weight: 600;
+}
+
+.btn-pk-outline:hover {
+    background-color: var(--pk-ink);
+    color: #fff;
+}
+
+/* Hero */
+.pk-hero {
+    background: linear-gradient(135deg, var(--pk-ink) 0%, #244B45 65%, #2F5C55 100%);
+    color: var(--pk-cream);
+    border-radius: 1.25rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.pk-hero h1, .pk-hero h2 {
+    color: var(--pk-cream);
+}
+
+.pk-hero-eyebrow {
+    color: #F4C0A9;
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* Editorial Cards & Book Covers */
+.pk-card {
+    background-color: var(--pk-card-bg);
+    border: 1px solid var(--pk-border);
+    border-radius: 0.9rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pk-book-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(27, 59, 54, 0.09);
+}
+
+.pk-book-cover {
+    aspect-ratio: 3 / 4;
+    background: linear-gradient(155deg, #1B3B36 0%, #2B544E 60%, #3A6B63 100%);
+    border-radius: 0.65rem;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.15rem;
+    color: var(--pk-cream);
+}
+
+.pk-book-cover img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pk-book-cover-placeholder-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.05rem;
+    line-height: 1.3;
+    font-weight: 700;
+    color: #FDFBF7;
+}
+
+.pk-book-cover-spine {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 10px;
+    background: rgba(0, 0, 0, 0.18);
+}
+
+.pk-price {
+    color: var(--pk-terracotta);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.pk-format-pill {
+    background-color: var(--pk-cream-alt);
+    color: var(--pk-ink);
+    border: 1px solid var(--pk-border);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+}
+
+.pk-category-card {
+    background-color: var(--pk-card-bg);
+    border: 1px solid var(--pk-border);
+    border-radius: 0.85rem;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+    text-decoration: none;
+    display: block;
+}
+
+.pk-category-card:hover {
+    border-color: var(--pk-terracotta);
+    transform: translateY(-2px);
+}
+
+/* Order Status Badges */
+.badge-status-pending {
+    background-color: #FFF3CD;
+    color: #856404;
+    border: 1px solid #FFE69C;
+}
+
+.badge-status-paid {
+    background-color: #CFE2FF;
+    color: #084298;
+    border: 1px solid #B6D4FE;
+}
+
+.badge-status-shipped {
+    background-color: #E0CFFc;
+    color: #432874;
+    border: 1px solid #C5B3E6;
+}
+
+.badge-status-completed {
+    background-color: #D1E7DD;
+    color: #0F5132;
+    border: 1px solid #BADBCC;
+}
+
+.badge-status-cancelled {
+    background-color: #F8D7DA;
+    color: #842029;
+    border: 1px solid #F5C2C7;
+}
+
+/* Footer */
+.pk-footer {
+    background-color: var(--pk-ink);
+    color: rgba(253, 251, 247, 0.82);
+    margin-top: auto;
+}
+
+.pk-footer a {
+    color: rgba(253, 251, 247, 0.82);
+    text-decoration: none;
+}
+
+.pk-footer a:hover {
+    color: #F4C0A9;
+}
+
+/* Admin Layout */
+.pk-admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.pk-admin-sidebar {
+    width: 260px;
+    background-color: var(--pk-ink);
+    color: var(--pk-cream);
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.pk-admin-sidebar .nav-link {
+    color: rgba(253, 251, 247, 0.8);
+    border-radius: 0.55rem;
+    padding: 0.65rem 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+}
+
+.pk-admin-sidebar .nav-link:hover,
+.pk-admin-sidebar .nav-link.active {
+    background-color: rgba(200, 90, 50, 0.22);
+    color: #FFFFFF;
+}
+
+.pk-admin-sidebar .nav-link.active {
+    border-left: 3px solid var(--pk-terracotta);
+}
+
+.pk-admin-main {
+    flex: 1;
+    min-width: 0;
+    background-color: var(--pk-cream);
+}
+
+.pk-stat-card {
+    background-color: #FFFFFF;
+    border: 1px solid var(--pk-border);
+    border-radius: 0.9rem;
+    padding: 1.25rem;
+}
+
+.pk-stat-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+@media (max-width: 991.98px) {
+    .pk-admin-wrapper {
+        flex-direction: column;
+    }
+    .pk-admin-sidebar {
+        width: 100%;
+    }
+}
